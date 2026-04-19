@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You :)</title>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffe6f0, #fff);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #ff4d88;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    img {
+      width: 220px;
+      border-radius: 15px;
+      margin: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      background: #ff4d88;
+      color: white;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff3377;
+    }
+
+    #msg {
+      display: none;
+      font-size: 22px;
+      margin-top: 25px;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .highlight {
+      color: #ff4d88;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Hey you :)</h1>
+<p>Just something random I made...</p>
+
+<img src="toy1.jpg">
+<img src="toy2.jpg">
+
+<p>These reminded me of you 🧸</p>
+
+<img src="her1.jpg">
+<img src="her2.jpg">
+<img src="her3.jpg">
+
+<p>And this is just you being you :)</p>
+
+<img src="flowers.jpg">
+
+<p>For you 🌸</p>
+
+<button onclick="showMessage()">Click me</button>
+
+<div id="msg">
+  You’re special to me 💗<br><br>
+  I’m here for you, always.<br><br>
+  Take care, okay?<br><br>
+  And stay happy :)<br><br>
+  <span class="highlight">(and yes, you’re cute too 😌)</span>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
